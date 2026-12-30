@@ -6,7 +6,7 @@
  "repo": "lixinyu-husn/cloud-open-14",
  "status": "stage_degraded",
  "source": "cloud",
- "at": "2026-12-30T03:22:20+00:00",
+ "at": "2026-12-30T03:25:42+00:00",
  "runner_os": "ubuntu-24.04",
  "triangle_size": 3,
  "guardians_per_project": 60,
@@ -532,11 +532,8 @@
   },
   {
    "type": "cross_triangle",
-   "from": "B10",
    "target": "B09",
-   "result": "dispatch_failed",
-   "workflow_rebuilt": false,
-   "code": 404
+   "result": "cooldown"
   }
  ],
  "isolation": {
