@@ -1,0 +1,21 @@
+{
+  "key_id": "K32",
+  "generation": 1,
+  "salt": "dead6639edbaccfd0e8a1739ab4d4096",
+  "owner_name": "bb",
+  "owner_uid": "3ca3da23-d8c2-4e42-a7d1-1001ca920641",
+  "base_fp": "8771f633ed1c",
+  "server_repo": "lixinyu-husn/cloud-open-14",
+  "envelope": "keys/K32-gen1.enc",
+  "cron": "31 */2 * * *",
+  "concurrency_group": "eternal-K32",
+  "triad_group": "T11",
+  "triad_role": "B",
+  "peers": [
+    "K31",
+    "K33",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "pending_relogin"
+}
